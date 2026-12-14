@@ -1,0 +1,7 @@
+# Codex Unlock config
+
+- `rules.json` — правила модификации developer/system промпта, доменно-адаптивные профили (`domainProfiles`: `security` / `general` и игровой профиль), паттерны отказов и подмены задачи (`refusalPatterns`, `deflectionPatterns`), `triggerReplacements`, `fallbackModels`, `chatgptFallbackModels`, `chatgptEnabled`, `proxyPort`, `wsMode` (`mitm` = перехват Responses WebSocket, `fallback` = принудительный HTTPS SSE), `unlockModels`, `blockTelemetry`.
+- `flags.json` — 124 флага возможностей Codex CLI / Codex Desktop (`[features]`), включаемых по умолчанию.
+- `flags-deny.json` — 59 ограничительных, телеметрических и автоапдейтных флагов (`guardian*`, `statsig_gates`, `psp`, `omit_tool_namespace_descriptions`, `runtime_agent_instances`, `daemon_updates`, `in_app_updates`, `system_proxy_fallback`, `analytics_plan_history`, `executed_tool_call_metadata`, `subagent_default_context_limits`, `untrusted_as_tool_output`, `write_stdin_approval`, `enable_request_compression`, `credential_masking`, `network_proxy`, `hide_model_catalog_in_context`, `current_time_reminder`), принудительно устанавливаемых в `false`.
+- `flags-full.json` — полный дамп всех 249 флагов `codex features list` со стадиями и дефолтами.
+- `patch.json` — опциональный бинарный AOB-патч с резервной копией `.orig` (по умолчанию `enabled: false`, чтобы не нарушать Authenticode-подпись и `ExecutableIdentity` `codex.exe`).

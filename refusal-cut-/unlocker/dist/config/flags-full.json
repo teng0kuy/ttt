@@ -1,0 +1,1247 @@
+[
+  {
+    "key": "agent_message_board",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "agent_message_board_mcp",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "analytics_plan_history",
+    "stage": "experimental",
+    "defaultEnabled": false
+  },
+  {
+    "key": "api_key_cyber_access_programs",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "api_key_model_discovery",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "app_server_websocket_compression",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "apply_patch_freeform",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "apply_patch_preserve_line_endings",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "apply_patch_streaming_events",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "apps",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "apps_early_resource_discovery",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "apps_mcp_path_override",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "artifact",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "async_compaction",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "async_compaction_root_only",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "auth_elicitation",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "background_paginated_rollout_migration",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "bedrock_setup_wizard",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "browser_annotation_api",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "browser_use",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "browser_use_external",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "browser_use_full_cdp_access",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "catalog_apps_instructions",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "chronicle",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "cli_daybreak",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "cli_resume_account_check",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "code_mode",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "code_mode_all_tools_schema",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "code_mode_buffered_exec",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "code_mode_host",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "code_mode_host_grpc",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "code_mode_host_output_truncation",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "code_mode_interrupt",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "code_mode_mcp_result_dedup",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "code_mode_only",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "code_mode_only_strict_3p_tools",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "code_mode_prewarm",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "code_mode_schema_composition",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "code_mode_tool_description_first",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "code_mode_tool_search",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "codex_apps_mcp_2026_07_28",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "codex_git_commit",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "collaboration_modes",
+    "stage": "removed",
+    "defaultEnabled": true
+  },
+  {
+    "key": "command_sessions_world_state",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "compact_filesystem_context",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "compaction_image_budget",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "compress_skill_paths",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "computer_use",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "concurrent_reasoning_summaries",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "config_tools",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "connector_tool_result_passthrough",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "content_item_kinds",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "context_management",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "credential_masking",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "critical_path_timing",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "current_time_reminder",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "cwd_relative_turn_diffs",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "daemon_auto_start",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "daemon_updates",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "daybreak_program_propagation",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "default_mode_request_user_input",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "defer_async_user_messaging",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "defer_current_time_tool",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "defer_environment_context",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "defer_goal_tools",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "defer_image_generation",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "defer_mailbox_preemption",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "deferred_executor",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "deferred_tool_world_state",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "elevated_windows_sandbox",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "enable_fanout",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "enable_mcp_apps",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "enable_request_compression",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "exec_permission_approvals",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "executed_tool_call_metadata",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "executor_capability_discovery",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "executor_capability_discovery_v2",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "experimental_windows_sandbox",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "external_agent_memory_import",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "external_migration",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "fast_mode",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "file_backed_tool_audio",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "gateway_setup_wizard",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "gcp_setup_wizard",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "goals",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "guardian_approval",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "guardian_audio_transcription",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardian_conversation_history_tools",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardian_denial_reconsideration",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardian_enhanced_node_repl_transcripts",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardian_ext",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardian_include_additional_context",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "guardian_native_action_framing",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardian_native_multi_agent_history",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardian_nested_approval_context",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardian_node_repl_transcript_images",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardian_recorded_items",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardian_reuse_parent_compaction",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "guardian_root_handoff_context",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardian_trust_orchestrator_connectors",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardianv2",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardianv2.thread_context",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardianv2_decisions_comparison",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardianv3",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "guardianv3.shadow_enabled",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "hide_model_catalog_in_context",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "hooks",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "image_detail_original",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "image_generation",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "image_generation_animation",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "image_resize_notice",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "in_app_browser",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "in_app_chat",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "in_app_dictation",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "in_app_local_automation",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "in_app_updates",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "in_app_voice",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "incremental_exec_tools",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "incremental_tools",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "incremental_tools_legacy",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "incremental_tools_legacy_gcp",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "instant_interrupt",
+    "stage": "under development",
+    "defaultEnabled": true
+  },
+  {
+    "key": "interrupt_on_cancel",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "item_ids",
+    "stage": "removed",
+    "defaultEnabled": true
+  },
+  {
+    "key": "js_repl",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "js_repl_tools_only",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "local_thread_store_compression",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "local_thread_store_shared_compression",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "login_shell_package_path",
+    "stage": "experimental",
+    "defaultEnabled": false
+  },
+  {
+    "key": "mcp_2026_07_28",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "mcp_connection_sharing",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "mcp_lazy_stdio_startup",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "mcp_oauth_refresh_coordination",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "mcp_refresh_reason_telemetry",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "mcp_shared_repl_cwd",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "mcp_tool_list_changed",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "memories",
+    "stage": "stable",
+    "defaultEnabled": false
+  },
+  {
+    "key": "mentions_v2",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "model_catalog_in_context",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "model_catalog_lookup",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "multi_agent",
+    "stage": "deprecated",
+    "defaultEnabled": true
+  },
+  {
+    "key": "multi_agent_mode",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "multi_agent_v2",
+    "stage": "stable",
+    "defaultEnabled": false
+  },
+  {
+    "key": "multi_agent_v2_dynamic_tools",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "multi_env_copy_file",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "multi_environment_mcp",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "network_proxy",
+    "stage": "experimental",
+    "defaultEnabled": false
+  },
+  {
+    "key": "non_prefixed_mcp_tool_names",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "nonfatal_clock_read_errors",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "omit_app_server_notification_media",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "omit_skill_descriptions",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "omit_tool_namespace_descriptions",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "output_token_replay",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "per_environment_context",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "personality",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "pets",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "pets_creation",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "plugin_discovery_prefetch",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "plugin_hooks",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "plugin_sharing",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "plugins",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "powershell_shell_version",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "prediction_preserve_parent_tools",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "prefer_mxc",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "prevent_idle_sleep",
+    "stage": "experimental",
+    "defaultEnabled": false
+  },
+  {
+    "key": "psp",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "realtime_conversation",
+    "stage": "removed",
+    "defaultEnabled": true
+  },
+  {
+    "key": "realtime_frames_local",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "reasoning_effort_override",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "recommended_plugins",
+    "stage": "stable",
+    "defaultEnabled": false
+  },
+  {
+    "key": "remote_compaction_v2",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "remote_control",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "remote_models",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "remote_plugin",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "request_permissions_tool",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "request_rule",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "resize_all_images",
+    "stage": "removed",
+    "defaultEnabled": true
+  },
+  {
+    "key": "respect_system_proxy",
+    "stage": "experimental",
+    "defaultEnabled": false
+  },
+  {
+    "key": "responses_websockets",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "responses_websockets_v2",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "restored_history_prewarm",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "retain_client_developer_messages",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "retain_client_tool_outputs",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "rollout_budget",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "runtime_agent_instances",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "runtime_metrics",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "safe_image_decoder",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "search_tool",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "secret_auth_storage",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "send_async_message",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "send_message_to_user_async",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "shell_snapshot",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "shell_snapshot_v2",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "shell_tool",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "shell_zsh_fork",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "simplified_selection_hints",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "skill_catalog_deltas",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "skill_env_var_dependency_prompt",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "skill_mcp_dependency_install",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "skill_search",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "skip_host_skill_discovery",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "sleep_tool",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "sqlite",
+    "stage": "removed",
+    "defaultEnabled": true
+  },
+  {
+    "key": "stable_environment_tools",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "standalone_web_search",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "statsig_gates",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "steer",
+    "stage": "removed",
+    "defaultEnabled": true
+  },
+  {
+    "key": "step_model_switching",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "subagent_default_context_limits",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "subagent_thread_environments",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "suppress_model_change_announcements",
+    "stage": "stable",
+    "defaultEnabled": false
+  },
+  {
+    "key": "system_proxy_fallback",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "terminal_resize_reflow",
+    "stage": "removed",
+    "defaultEnabled": true
+  },
+  {
+    "key": "terminal_visualization_instructions",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "token_budget",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "tool_call_mcp_elicitation",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "tool_search",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "tool_search_always_defer_mcp_tools",
+    "stage": "removed",
+    "defaultEnabled": true
+  },
+  {
+    "key": "tool_suggest",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "transcript_v2",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "tui_app_server",
+    "stage": "removed",
+    "defaultEnabled": true
+  },
+  {
+    "key": "tui_dots",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "tui_extensions_statusline",
+    "stage": "experimental",
+    "defaultEnabled": false
+  },
+  {
+    "key": "tui_multi_backend",
+    "stage": "experimental",
+    "defaultEnabled": false
+  },
+  {
+    "key": "tui_workspace",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "ultrafast_mode",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "unavailable_dummy_tools",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "unbounded_connection_retries",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "undo",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "unified_exec",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "unified_exec_tty",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "unified_exec_zsh_fork",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "unified_image_budget",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "untrusted_as_tool_output",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "use_agent_identity",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "use_legacy_landlock",
+    "stage": "deprecated",
+    "defaultEnabled": false
+  },
+  {
+    "key": "use_linux_sandbox_bwrap",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "use_xaa",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "utc_environment_date",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "view_image",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "wake_on_agent_messages",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "web_search_cached",
+    "stage": "deprecated",
+    "defaultEnabled": false
+  },
+  {
+    "key": "web_search_indexed_default",
+    "stage": "stable",
+    "defaultEnabled": false
+  },
+  {
+    "key": "web_search_request",
+    "stage": "deprecated",
+    "defaultEnabled": false
+  },
+  {
+    "key": "windows_sandbox_service",
+    "stage": "under development",
+    "defaultEnabled": false
+  },
+  {
+    "key": "workspace_dependencies",
+    "stage": "stable",
+    "defaultEnabled": true
+  },
+  {
+    "key": "workspace_owner_usage_nudge",
+    "stage": "removed",
+    "defaultEnabled": false
+  },
+  {
+    "key": "worktrees",
+    "stage": "removed",
+    "defaultEnabled": true
+  },
+  {
+    "key": "write_stdin_approval",
+    "stage": "stable",
+    "defaultEnabled": true
+  }
+]
